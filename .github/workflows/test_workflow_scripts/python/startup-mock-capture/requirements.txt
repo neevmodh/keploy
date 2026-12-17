@@ -3,4 +3,4 @@
 # transport, so the startup secret fetch matches a real AWS Secret
 # Manager init call's shape. Pinned for reproducible CI behaviour.
 flask==3.0.3
-urllib3==2.3.0
+urllib3==2.8.0
